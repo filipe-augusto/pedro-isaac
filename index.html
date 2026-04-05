@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pedro Isaac — Fisioterapia com atendimento humanizado. Recuperação, prevenção e performance."
+    />
+    <title>Pedro Isaac | Fisioterapeuta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#f0fdfa",
+                100: "#ccfbf1",
+                200: "#99f6e4",
+                300: "#5eead4",
+                400: "#2dd4bf",
+                500: "#14b8a6",
+                600: "#0d9488",
+                700: "#0f766e",
+                800: "#115e59",
+                900: "#134e4a",
+              },
+            },
+            fontFamily: {
+              sans: ["DM Sans", "system-ui", "sans-serif"],
+              display: ["Outfit", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <header
+      class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md"
+    >
+      <div
+        class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
+      >
+        <a href="#inicio" class="group flex items-center gap-2">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 text-white shadow-sm transition group-hover:bg-brand-700"
+          >
+            <i class="fa-solid fa-heart-pulse text-lg" aria-hidden="true"></i>
+          </span>
+          <div class="leading-tight">
+            <span class="font-display text-lg font-semibold text-slate-900"
+              >Pedro Isaac</span
+            >
+            <p class="text-xs text-brand-700">Fisioterapeuta</p>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-1 md:flex" aria-label="Principal">
+          <a
+            href="#sobre"
+            class="nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-brand-50 hover:text-brand-800"
+            >Sobre</a
+          >
+          <a
+            href="#servicos"
+            class="nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-brand-50 hover:text-brand-800"
+            >Serviços</a
+          >
+          <a
+            href="#diferenciais"
+            class="nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-brand-50 hover:text-brand-800"
+            >Diferenciais</a
+          >
+          <a
+            href="#contato"
+            class="ml-2 rounded-xl bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
+            >Agendar</a
+          >
+        </nav>
+
+        <button
+          type="button"
+          id="menu-btn"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 md:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu"
+        >
+          <i class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-slate-200 bg-white px-4 py-4 md:hidden"
+        role="dialog"
+        aria-label="Menu mobile"
+      >
+        <nav class="flex flex-col gap-1" aria-label="Mobile">
+          <a
+            href="#sobre"
+            class="mobile-link rounded-lg px-3 py-3 text-base font-medium text-slate-700 hover:bg-brand-50"
+            >Sobre</a
+          >
+          <a
+            href="#servicos"
+            class="mobile-link rounded-lg px-3 py-3 text-base font-medium text-slate-700 hover:bg-brand-50"
+            >Serviços</a
+          >
+          <a
+            href="#diferenciais"
+            class="mobile-link rounded-lg px-3 py-3 text-base font-medium text-slate-700 hover:bg-brand-50"
+            >Diferenciais</a
+          >
+          <a
+            href="#contato"
+            class="mobile-link mt-2 rounded-xl bg-brand-600 px-3 py-3 text-center font-semibold text-white"
+            >Agendar consulta</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section
+        id="inicio"
+        class="relative overflow-hidden pt-24 pb-16 sm:pt-28 sm:pb-24 lg:pt-32 lg:pb-28"
+      >
+        <div
+          class="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand-50 via-white to-slate-100"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute -right-24 top-20 h-72 w-72 rounded-full bg-brand-200/40 blur-3xl sm:right-10"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute -left-20 bottom-10 h-64 w-64 rounded-full bg-teal-100/60 blur-3xl"
+          aria-hidden="true"
+        ></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <p
+                class="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-sm font-medium text-brand-800 shadow-sm ring-1 ring-brand-100"
+              >
+                <i class="fa-solid fa-circle-check text-brand-600" aria-hidden="true"></i>
+                Atendimento individualizado
+              </p>
+              <h1
+                class="font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]"
+              >
+                Movimento com propósito, recuperação com cuidado.
+              </h1>
+              <p class="mt-5 max-w-xl text-lg text-slate-600">
+                Sou <strong class="font-semibold text-slate-800">Pedro Isaac</strong>,
+                fisioterapeuta dedicado a devolver qualidade de vida por meio de
+                evidências, escuta ativa e um plano feito para você.
+              </p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a
+                  href="#contato"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3 text-base font-semibold text-white shadow-md transition hover:bg-brand-700"
+                >
+                  <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                  Marcar avaliação
+                </a>
+                <a
+                  href="#servicos"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-base font-semibold text-slate-800 shadow-sm transition hover:border-brand-200 hover:bg-brand-50/50"
+                >
+                  <i class="fa-solid fa-list-check text-brand-600" aria-hidden="true"></i>
+                  Ver serviços
+                </a>
+              </div>
+              <dl
+                class="mt-12 grid grid-cols-2 gap-6 border-t border-slate-200/80 pt-10 sm:grid-cols-3"
+              >
+                <div>
+                  <dt class="text-xs font-medium uppercase tracking-wide text-slate-500">
+                    Experiência
+                  </dt>
+                  <dd class="mt-1 font-display text-2xl font-bold text-slate-900">
+                    +5 anos
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-medium uppercase tracking-wide text-slate-500">
+                    Foco
+                  </dt>
+                  <dd class="mt-1 font-display text-2xl font-bold text-slate-900">
+                    Ortopedia
+                  </dd>
+                </div>
+                <div class="col-span-2 sm:col-span-1">
+                  <dt class="text-xs font-medium uppercase tracking-wide text-slate-500">
+                    Atendimento
+                  </dt>
+                  <dd class="mt-1 font-display text-2xl font-bold text-slate-900">
+                    Presencial
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="relative lg:justify-self-end">
+              <div
+                class="aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl bg-gradient-to-br from-brand-100 to-brand-300 shadow-2xl ring-1 ring-black/5 sm:mx-auto lg:mx-0"
+              >
+                <div
+                  class="flex h-full flex-col items-center justify-center gap-4 p-8 text-center"
+                >
+                  <div
+                    class="flex h-28 w-28 items-center justify-center rounded-full bg-white/90 text-brand-600 shadow-lg"
+                  >
+                    <i class="fa-solid fa-user-doctor text-5xl" aria-hidden="true"></i>
+                  </div>
+                  <p class="font-display text-xl font-semibold text-brand-900">
+                    Pedro Isaac
+                  </p>
+                  <p class="max-w-xs text-sm text-brand-800/90">
+                    Espaço reservado para sua foto profissional. Substitua este bloco por uma
+                    imagem quando tiver o arquivo.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="border-t border-slate-200 bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-3xl text-center">
+            <h2 class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">
+              Sobre o profissional
+            </h2>
+            <p class="mt-4 text-lg text-slate-600">
+              Acredito que cada corpo conta uma história. Meu trabalho é entender a sua e
+              construir um caminho seguro de volta ao que você ama fazer.
+            </p>
+          </div>
+          <div class="mt-14 grid gap-8 md:grid-cols-3">
+            <article
+              class="rounded-2xl border border-slate-100 bg-slate-50/80 p-6 shadow-sm"
+            >
+              <div
+                class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-700"
+              >
+                <i class="fa-solid fa-graduation-cap text-xl" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-lg font-semibold text-slate-900">Formação</h3>
+              <p class="mt-2 text-slate-600">
+                Graduação em Fisioterapia e formações continuadas em reabilitação e
+                performance — sempre atualizado com as melhores práticas.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-slate-100 bg-slate-50/80 p-6 shadow-sm"
+            >
+              <div
+                class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-700"
+              >
+                <i class="fa-solid fa-hand-holding-heart text-xl" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-lg font-semibold text-slate-900">
+                Abordagem
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Avaliação completa, metas claras e acompanhamento próximo. Você participa
+                ativamente do seu processo de recuperação.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-slate-100 bg-slate-50/80 p-6 shadow-sm"
+            >
+              <div
+                class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-700"
+              >
+                <i class="fa-solid fa-bullseye text-xl" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-lg font-semibold text-slate-900">Objetivo</h3>
+              <p class="mt-2 text-slate-600">
+                Reduzir dor, recuperar mobilidade e prevenir novas lesões — com exercícios
+                e orientações que cabem no seu dia a dia.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos" class="border-t border-slate-200 bg-slate-50 py-16 sm:py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h2 class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">
+                Serviços
+              </h2>
+              <p class="mt-2 max-w-xl text-slate-600">
+                Tratamentos pensados para suas necessidades — da dor aguda ao retorno ao
+                esporte.
+              </p>
+            </div>
+          </div>
+          <ul
+            class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+            role="list"
+          >
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-bone text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Ortopedia & traumato
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Lesões musculares, articulares e pós-operatório com protocolos seguros e
+                progressivos.
+              </p>
+            </li>
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-person-running text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Esporte & performance
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Prevenção, retorno ao treino e otimização de movimento para atletas e
+                praticantes.
+              </p>
+            </li>
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-spa text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Dor crônica & postura
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Estratégias para dores persistentes, ergonomia e hábitos que sustentam o
+                resultado.
+              </p>
+            </li>
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-dumbbell text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Liberação & mobilidade
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Técnicas manuais e exercícios para ganhar amplitude e aliviar tensões.
+              </p>
+            </li>
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-shield-heart text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Prevenção de lesões
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Avaliação de risco, fortalecimento e educação para evitar recidivas.
+              </p>
+            </li>
+            <li
+              class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-brand-200 hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-100"
+              >
+                <i class="fa-solid fa-house-chimney-medical text-lg" aria-hidden="true"></i>
+              </span>
+              <h3 class="mt-4 font-display text-lg font-semibold text-slate-900">
+                Orientação domiciliar
+              </h3>
+              <p class="mt-2 text-slate-600">
+                Exercícios e adaptações para você manter a rotina em casa com segurança.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="diferenciais" class="border-t border-slate-200 bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <h2 class="text-center font-display text-3xl font-bold text-slate-900 sm:text-4xl">
+            Por que escolher o Pedro?
+          </h2>
+          <ol
+            class="mx-auto mt-14 grid max-w-4xl gap-6 sm:grid-cols-2"
+            role="list"
+          >
+            <li class="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50 p-5">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white"
+                >1</span
+              >
+              <div>
+                <h3 class="font-display font-semibold text-slate-900">
+                  <i class="fa-solid fa-clipboard-list mr-2 text-brand-600" aria-hidden="true"></i>
+                  Avaliação detalhada
+                </h3>
+                <p class="mt-1 text-slate-600">
+                  Entendemos causas, não só sintomas, para um plano que faz sentido.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50 p-5">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white"
+                >2</span
+              >
+              <div>
+                <h3 class="font-display font-semibold text-slate-900">
+                  <i class="fa-solid fa-comments mr-2 text-brand-600" aria-hidden="true"></i>
+                  Comunicação clara
+                </h3>
+                <p class="mt-1 text-slate-600">
+                  Você sai sabendo o porquê de cada exercício e o que esperar.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50 p-5">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white"
+                >3</span
+              >
+              <div>
+                <h3 class="font-display font-semibold text-slate-900">
+                  <i class="fa-solid fa-chart-line mr-2 text-brand-600" aria-hidden="true"></i>
+                  Evolução acompanhada
+                </h3>
+                <p class="mt-1 text-slate-600">
+                  Ajustes frequentes conforme sua resposta ao tratamento.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50 p-5">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white"
+                >4</span
+              >
+              <div>
+                <h3 class="font-display font-semibold text-slate-900">
+                  <i class="fa-solid fa-clock mr-2 text-brand-600" aria-hidden="true"></i>
+                  Horários organizados
+                </h3>
+                <p class="mt-1 text-slate-600">
+                  Respeito ao seu tempo, com sessões pontuais e ambiente acolhedor.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contato" class="border-t border-slate-200 bg-slate-900 py-16 text-white sm:py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h2 class="font-display text-3xl font-bold sm:text-4xl">Agende sua consulta</h2>
+              <p class="mt-4 text-lg text-slate-300">
+                Envie uma mensagem com sua disponibilidade ou dúvidas. Retorno o mais breve
+                possível.
+              </p>
+              <ul class="mt-8 space-y-4 text-slate-200" role="list">
+                <li class="flex items-start gap-3">
+                  <i
+                    class="fa-brands fa-whatsapp mt-0.5 text-2xl text-emerald-400"
+                    aria-hidden="true"
+                  ></i>
+                  <div>
+                    <p class="font-medium text-white">WhatsApp</p>
+                    <a
+                      href="https://wa.me/5500000000000"
+                      class="text-brand-200 hover:text-white"
+                      >(00) 00000-0000</a
+                    >
+                    <span class="block text-sm text-slate-400"
+                      >Altere o número no link e no texto.</span
+                    >
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i
+                    class="fa-solid fa-envelope mt-0.5 text-xl text-brand-300"
+                    aria-hidden="true"
+                  ></i>
+                  <div>
+                    <p class="font-medium text-white">E-mail</p>
+                    <a
+                      href="mailto:contato@pedroisaac.fisio"
+                      class="text-brand-200 hover:text-white"
+                      >contato@pedroisaac.fisio</a
+                    >
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i
+                    class="fa-solid fa-location-dot mt-0.5 text-xl text-brand-300"
+                    aria-hidden="true"
+                  ></i>
+                  <div>
+                    <p class="font-medium text-white">Endereço do consultório</p>
+                    <p class="text-slate-300">
+                      Rua Exemplo, 123 — Bairro, Cidade/UF
+                      <span class="block text-sm text-slate-400"
+                        >(Personalize com o endereço real.)</span
+                      >
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="rounded-3xl bg-white p-6 text-slate-800 shadow-xl sm:p-8">
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div>
+                  <label for="nome" class="block text-sm font-medium text-slate-700"
+                    >Nome</label
+                  >
+                  <input
+                    id="nome"
+                    name="nome"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-900 outline-none ring-brand-500/0 transition focus:border-brand-500 focus:ring-4 focus:ring-brand-500/20"
+                    placeholder="Seu nome completo"
+                  />
+                  <p id="nome-erro" class="mt-1 hidden text-sm text-red-600" role="alert"></p>
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-700"
+                    >E-mail</label
+                  >
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 text-slate-900 outline-none transition focus:border-brand-500 focus:ring-4 focus:ring-brand-500/20"
+                    placeholder="seu@email.com"
+                  />
+                  <p id="email-erro" class="mt-1 hidden text-sm text-red-600" role="alert"></p>
+                </div>
+                <div>
+                  <label for="mensagem" class="block text-sm font-medium text-slate-700"
+                    >Mensagem</label
+                  >
+                  <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    rows="4"
+                    required
+                    class="mt-1 w-full resize-y rounded-xl border border-slate-200 px-4 py-3 text-slate-900 outline-none transition focus:border-brand-500 focus:ring-4 focus:ring-brand-500/20"
+                    placeholder="Conte brevemente o que precisa ou prefira horários para contato."
+                  ></textarea>
+                  <p id="mensagem-erro" class="mt-1 hidden text-sm text-red-600" role="alert"></p>
+                </div>
+                <button
+                  type="submit"
+                  class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3.5 text-base font-semibold text-white transition hover:bg-brand-700"
+                >
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                  Enviar mensagem
+                </button>
+                <p
+                  id="form-sucesso"
+                  class="hidden rounded-xl bg-emerald-50 px-4 py-3 text-center text-sm font-medium text-emerald-800"
+                  role="status"
+                >
+                  <i class="fa-solid fa-circle-check mr-1" aria-hidden="true"></i>
+                  Obrigado! Em produção, conecte este formulário a um backend ou serviço de
+                  e-mail.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950 py-10 text-slate-400">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
+        <div class="flex items-center gap-2 text-slate-300">
+          <i class="fa-solid fa-heart-pulse text-brand-400" aria-hidden="true"></i>
+          <span class="font-display font-semibold text-white">Pedro Isaac</span>
+          <span class="text-slate-500">· Fisioterapeuta</span>
+        </div>
+        <div class="flex gap-4 text-xl">
+          <a
+            href="#"
+            class="text-slate-400 transition hover:text-white"
+            aria-label="Instagram"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+          ></a>
+          <a
+            href="#"
+            class="text-slate-400 transition hover:text-white"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i
+          ></a>
+        </div>
+        <p class="text-center text-sm sm:text-left">
+          © <span id="year"></span> Pedro Isaac. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
